@@ -1,0 +1,104 @@
+{
+  "comics": [
+    {
+      "id": 1,
+      "title": "Senja di Lotus City",
+      "author": "Mira Arini",
+      "rating": 4.9,
+      "year": 2024,
+      "status": "Ongoing",
+      "genres": ["Romance", "Drama"],
+      "cover": "https://picsum.photos/seed/comic1/540/780"
+    },
+    {
+      "id": 2,
+      "title": "Shadow Breaker",
+      "author": "Raka Pratama",
+      "rating": 4.7,
+      "year": 2023,
+      "status": "Complete",
+      "genres": ["Action", "Fantasy"],
+      "cover": "https://picsum.photos/seed/comic2/540/780"
+    },
+    {
+      "id": 3,
+      "title": "Neon Highway",
+      "author": "Lina Cahaya",
+      "rating": 4.8,
+      "year": 2025,
+      "status": "Ongoing",
+      "genres": ["Sci-Fi", "Thriller"],
+      "cover": "https://picsum.photos/seed/comic3/540/780"
+    },
+    {
+      "id": 4,
+      "title": "Pintu Terlarang",
+      "author": "Andi Hidayat",
+      "rating": 4.6,
+      "year": 2022,
+      "status": "Complete",
+      "genres": ["Horror", "Mystery"],
+      "cover": "https://picsum.photos/seed/comic4/540/780"
+    },
+    {
+      "id": 5,
+      "title": "Kisah Bintang Jalanan",
+      "author": "Sari Nur",
+      "rating": 4.5,
+      "year": 2024,
+      "status": "Ongoing",
+      "genres": ["Slice of Life", "Music"],
+      "cover": "https://picsum.photos/seed/comic5/540/780"
+    },
+    {
+      "id": 6,
+      "title": "Eksperimen Alkimia",
+      "author": "Dimas Jaya",
+      "rating": 4.7,
+      "year": 2021,
+      "status": "Complete",
+      "genres": ["Fantasy", "Adventure"],
+      "cover": "https://picsum.photos/seed/comic6/540/780"
+    },
+    {
+      "id": 7,
+      "title": "Pelarian Hujan",
+      "author": "Nabila Fathiya",
+      "rating": 4.8,
+      "year": 2025,
+      "status": "Ongoing",
+      "genres": ["Romance", "Mystery"],
+      "cover": "https://picsum.photos/seed/comic7/540/780"
+    },
+    {
+      "id": 8,
+      "title": "Gadget Samurai",
+      "author": "Fajar Putra",
+      "rating": 4.4,
+      "year": 2023,
+      "status": "Complete",
+      "genres": ["Action", "Sci-Fi"],
+      "cover": "https://picsum.photos/seed/comic8/540/780"
+    },
+    {
+      "id": 9,
+      "title": "Harmoni Kota Malam",
+      "author": "Dita Aulia",
+      "rating": 4.6,
+      "year": 2024,
+      "status": "Ongoing",
+      "genres": ["Drama", "Music"],
+      "cover": "https://picsum.photos/seed/comic9/540/780"
+    },
+    {
+      "id": 10,
+      "title": "Arsip Prajurit",
+      "author": "Bima Sakti",
+      "rating": 4.7,
+      "year": 2022,
+      "status": "Complete",
+      "genres": ["Adventure", "Fantasy"],
+      "cover": "https://picsum.photos/seed/comic10/540/780"
+    }
+  ]
+}

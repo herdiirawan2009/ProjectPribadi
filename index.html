@@ -1,0 +1,107 @@
+﻿<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>KomikVerse | Komik Bersih & Konsisten</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://unpkg.com/lucide@0.435.0/dist/lucide.min.js"
+      defer
+    ></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div>
+          <p class="eyebrow">Aplikasi Web Baca Komik</p>
+          <h1>KomikVerse</h1>
+          <p class="hero-copy">
+            Aplikasi baca komik yang konsisten di desktop dan mobile. Fokus pada
+            clean layout dan pengalaman tanpa distraksi.
+          </p>
+        </div>
+        <a class="button button-primary" href="#popular">Jelajahi Popular</a>
+      </header>
+
+      <nav class="site-nav" aria-label="Navigasi konten komik">
+        <a class="site-nav-link active" href="#popular">Popular</a>
+        <a class="site-nav-link" href="#genres">Genres</a>
+        <a class="site-nav-link" href="#new">New</a>
+        <a class="site-nav-link" href="#trending">Trending</a>
+      </nav>
+
+      <section class="hero-section">
+        <span class="hero-badge">Rekomendasi Minggu Ini</span>
+        <h2>Grid komik yang tetap konsisten tanpa mengorbankan proporsi.</h2>
+        <p>
+          Dengan layout yang seragam pada semua layar, pengalaman baca tetap
+          nyaman dan mudah dinavigasi.
+        </p>
+
+        <div class="hero-action-row">
+          <div class="search-field">
+            <span data-lucide="search"></span>
+            <label class="visually-hidden" for="searchInput">Cari komik</label>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Cari judul, penulis, atau genre"
+              autocomplete="off"
+            />
+          </div>
+          <div class="hero-buttons">
+            <button class="button button-tertiary" type="button">Semua</button>
+            <button class="button button-tertiary" type="button">Terbaik</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="filter-section" id="genres" aria-label="Filter genre">
+        <p class="filter-label">Filter genre populer:</p>
+        <div class="filter-buttons" id="genreFilters"></div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <p>Total Komik</p>
+          <strong id="statTotal">0</strong>
+        </article>
+        <article class="stat-card">
+          <p>Genre Aktif</p>
+          <strong id="statGenres">All</strong>
+        </article>
+        <article class="stat-card">
+          <p>Hasil Pencarian</p>
+          <strong id="statResults">0</strong>
+        </article>
+      </section>
+
+      <main class="main-content">
+        <section class="section-intro">
+          <div>
+            <p class="section-subtitle">Library</p>
+            <h2 id="popular">Popular Today</h2>
+          </div>
+          <p class="section-description">
+            Komik dengan thumbnail proporsional, chapter, rating, dan teks yang
+            mudah dibaca.
+          </p>
+        </section>
+
+        <section class="comic-grid" id="comicGrid" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
